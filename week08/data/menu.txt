@@ -2,7 +2,7 @@ C01|Espresso|coffee|65.00|25
 C02|Cappuccino|coffee|90.00|18
 C03|Iced Latte|coffee|95.00|12
 T01|Turkish Tea|tea|25.00|50
-T02|Chai Tea|tea|60.00|20
+T02|Green Tea|tea|60.00|20
 T03|Iced Tea|tea|70.00|30
 F01|Croissant|food|80.00|10
 F02|Brownie|food|105.00|8
