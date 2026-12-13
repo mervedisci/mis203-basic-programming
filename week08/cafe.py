@@ -62,3 +62,4 @@ class Order:
         output.append(f"Discount: {self.discount():.2f} TRY")
         output.append(f"Total: {self.total():.2f} TRY")
         return "\n".join(output)
+        
