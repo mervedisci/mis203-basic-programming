@@ -6,4 +6,4 @@ T02|Green Tea|tea|60.00|20
 T03|Iced Tea|tea|70.00|30
 F01|Croissant|food|80.00|10
 F02|Brownie|food|105.00|8
-F03|Toast|food|150.00|8
+F03|Toast|food|150.00|10
