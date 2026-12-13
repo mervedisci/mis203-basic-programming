@@ -88,3 +88,4 @@ def write_report(lines):
     with open(report_file, "w", encoding="utf-8") as file:
         for line in lines:
             file.writelines(line + "\n")
+
